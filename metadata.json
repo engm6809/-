@@ -1,0 +1,6 @@
+{
+  "name": "ميزانيتي",
+  "description": "ميزانيتي – أمان البيت لإدارة ميزانية الأسرة المصرية ومتابعة التموين والصدقة والادخار بدون إنترنت",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">ميزانيتي</string>
+    <string name="app_subtitle">أمان البيت</string>
+    <string name="currency_egp">ج.م</string>
+    <string name="nav_dashboard">الرئيسية</string>
+    <string name="nav_transactions">المعاملات</string>
+    <string name="nav_charity_savings">الصدقة والطوارئ</string>
+    <string name="nav_safety">أمان البيت</string>
+    <string name="nav_reports">التقارير</string>
+    <string name="action_add">إضافة</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_edit">تعديل</string>
+    <string name="backup_restore_title">النسخ الاحتياطي والاستعادة</string>
+    <string name="toggle_theme_desc">تبديل المظهر النهاري والليلي</string>
+    <string name="open_backup_desc">فتح النسخ الاحتياطي والاستعادة</string>
+</resources>
